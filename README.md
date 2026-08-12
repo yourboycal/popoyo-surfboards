@@ -1,12 +1,12 @@
-# Popoyo Surfboard Rentals & Ding Repair — website
+# Popoyo Surfboards — website
 
-A single-page website. Plain HTML and CSS, no build step, no dependencies, no
-framework. You can open `index.html` in a browser and it just works.
+A single-page website. Plain HTML and CSS, no build step, no dependencies.
+Open `index.html` in a browser and it works.
 
 ```
 index.html      all the content and text
-styles.css      all the design — colours are at the very top
-script.js       sticky header, mobile menu, footer year
+styles.css      all the design — colours are at the top
+script.js       sticky header, footer year
 images/         photos (currently placeholders)
 ```
 
@@ -14,113 +14,82 @@ images/         photos (currently placeholders)
 
 ## 1. The photo shot list
 
-Every placeholder image tells you what to shoot. Take these on your phone,
-landscape, in decent light. Golden hour (an hour before sunset) makes everything
-look expensive.
+Every placeholder tells you what to shoot. Phone camera is fine. Golden hour
+(the hour before sunset) makes everything look expensive.
 
 | File to create | The shot |
 |---|---|
-| `hero-house.jpg` | **Most important.** The white house on the cliff, wide, from the beach. Late afternoon. This is the first thing anyone sees. |
-| `boards-rack.jpg` | The rack of boards straight on. Show the range — softtops next to shortboards. |
-| `wetsuits.jpg` | Rash guards / wetsuits hanging up. Natural light. |
-| `anthony-advice.jpg` | Anthony looking out at the break, pointing. Candid beats posed. |
-| `repair-bench.jpg` | The repair bench — resin, tools, a board mid-repair. Messy is good, it looks real. |
+| `hero-house.jpg` | **Most important.** The white house on the cliff, wide, from the beach. Late afternoon. |
+| `boards-rack.jpg` | The rack of boards straight on. Show the range. |
+| `repair-bench.jpg` | The repair bench — resin, tools, a board mid-repair. Messy looks real. |
 | `anthony.jpg` | Portrait of Anthony. Board or ocean behind him. |
-| `step-1.jpg` | Finca Bar & Restaurant from the road — the landmark people start from. |
-| `step-2.jpg` | Looking up at the cliff from the sand, shot from where a person would stand. |
-| `step-3.jpg` | The white house + the board rental sign, close enough to be unmistakable. |
-| `social-share.jpg` | Optional. The hero shot again, 1200×630px. Shows as the preview when the link is shared on WhatsApp. |
+| `step-1.jpg` | Finca Bar & Restaurant from the road. |
+| `step-2.jpg` | Looking up at the cliff from the sand, from where a person would stand. |
+| `step-3.jpg` | The white house with the boards out front. |
+| `social-share.jpg` | Optional. The hero shot at 1200×630px — the preview when the link is shared on WhatsApp. |
 
 **To swap a photo in:**
 
-1. Save your photo into the `images/` folder with the exact name from the table.
-2. Open `index.html`, find the matching line (search for the old `.svg` filename).
-3. Change `.svg` to `.jpg`. That's the whole job.
-
-For example, change this:
+1. Save it into `images/` with the exact name above.
+2. In `index.html`, find the line with the old `.svg` filename.
+3. Change `.svg` to `.jpg`. Done.
 
 ```html
-<img src="images/hero-house.svg" alt="...">
+<img src="images/hero-house.svg" alt="...">   →   <img src="images/hero-house.jpg" alt="...">
 ```
 
-to this:
-
-```html
-<img src="images/hero-house.jpg" alt="...">
-```
-
-**Shrink the photos before uploading them.** A phone photo is ~5MB, which is
-painful on Nicaraguan wifi. Drop them on https://squoosh.app and export at about
-2000px wide — they'll come out around 300KB and look identical.
+**Shrink photos first.** A phone photo is ~5MB, painful on Nicaraguan wifi.
+Drop them on https://squoosh.app and export at ~2000px wide — about 300KB, and
+they look identical.
 
 ---
 
-## 2. Things to confirm with Anthony
+## 2. To confirm with Anthony
 
-Search `index.html` for `TODO` to find these in the code.
+Search `index.html` for `TODO`.
 
-- [ ] **The exact map pin.** The coordinates in the map are approximate. Stand at
-      the house, open Google Maps on your phone, long-press to drop a pin, and
-      copy the numbers. Replace `11.4746,-86.1245` everywhere it appears
-      (3 places in `index.html`, plus the `geo` block at the bottom).
-- [ ] **His Facebook URL** — the "Anthony on Facebook" link is a placeholder.
-- [ ] **Wetsuit and rash guard prices** — the card currently says "ask us".
-- [ ] **Ding repair prices** — deliberately left out. If he has a starting price,
-      it'd be worth adding.
-- [ ] **The multi-day discount.** His old site said C$500 for 24 hours, "reduced
-      by $1 for each additional day" — mixing córdobas and dollars. Worth making
-      that consistent.
-- [ ] **Is +505 8796 6391 definitely the WhatsApp number?** Every button on the
-      site points at it.
+- [ ] **The map pin is wrong** — it currently sits in the estuary, not on the
+      beach. Stand at the house, long-press in Google Maps, copy the
+      coordinates, and replace `11.4746,-86.1245` (3 places in `index.html`).
+- [ ] **$12/day and $150** — confirm both. His old site said C$500 for 24 hours
+      (about $13.50), so $12 may be the multi-day rate rather than the day-one rate.
+- [ ] **Ding repair** — currently says "Ask us". Add a starting price if he has one.
+- [ ] **Is +505 8796 6391 definitely WhatsApp?** Every button points at it.
 
 ---
 
 ## 3. Putting it online
 
-The domain `popoyosurfboards.com` currently points at Wix. Two options:
-
-### Option A — free hosting, cancel Wix (recommended)
-
 1. Go to https://app.netlify.com/drop
-2. Drag the whole `popoyo-surfboards` folder onto the page.
-3. It's live in about 10 seconds on a free `.netlify.app` address. Show Anthony
-   this before touching the real domain.
-4. When he's happy: in Netlify, add `popoyosurfboards.com` as a custom domain,
-   and it tells you exactly which DNS records to change at his registrar.
-5. Once the domain has moved, he can cancel the Wix subscription.
+2. Drag the `popoyo-surfboards` folder onto the page.
+3. Live in ~10 seconds on a free address. Show Anthony this before touching the
+   real domain.
+4. When he's happy, add `popoyosurfboards.com` as a custom domain in Netlify —
+   it tells you which DNS records to change.
+5. Then he can cancel Wix.
 
-Cloudflare Pages works the same way and is also free.
-
-### Option B — keep Wix
-
-If he wants to keep editing it himself, the content and structure here can be
-rebuilt inside his existing Wix editor. Slower, and it'll never look quite this
-clean, but nothing has to change on the hosting side.
+Cloudflare Pages works the same way, also free.
 
 ---
 
 ## 4. Worth doing after launch
 
-- **Google Business Profile.** For someone searching "surfboard rental Popoyo"
-  this matters *more than the website does*. Free, takes 15 minutes on his phone
-  at https://business.google.com. Add the photos from the shot list, hours, and
-  the WhatsApp number. This is probably the single highest-value thing you can
-  do for him.
-- **A Spanish version.** The site is English-only right now. The structure makes
-  it easy to add later — worth doing once the English copy is locked.
+**Google Business Profile.** For anyone searching "surfboard rental Popoyo" this
+matters more than the website does. Free, 15 minutes on his phone at
+https://business.google.com. Add the photos, hours and the WhatsApp number.
+Probably the highest-value thing you can do for him.
+
+A Spanish version is worth adding once the English copy is locked.
 
 ---
 
-## 5. Editing the text
+## 5. Editing
 
-Everything is in `index.html` as plain readable text. Find the sentence you want
-to change, change it, save, refresh the browser. Nothing to compile.
+All text is in `index.html` as plain readable sentences. Change it, save,
+refresh. Colours are the first block of `styles.css` — change one value and it
+updates everywhere.
 
-To change the colours, open `styles.css` — the first block is a list of every
-colour used on the site, with names like `--sunset` and `--ocean`. Change one
-value and it updates everywhere.
-
-To preview locally, run this in the project folder:
+To preview locally:
 
 ```bash
 python3 -m http.server 4180
