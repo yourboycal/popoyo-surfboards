@@ -6,42 +6,49 @@ Open `index.html` in a browser and it works.
 ```
 index.html      all the content and text
 styles.css      all the design — colours are at the top
-script.js       sticky header, footer year
-images/         photos (currently placeholders)
+script.js       the footer year
+images/         logo, hero photo, and placeholders for the rest
 ```
 
 ---
 
-## 1. The photo shot list
+## 1. Brand assets — already done
 
-Every placeholder tells you what to shoot. Phone camera is fine. Golden hour
-(the hour before sunset) makes everything look expensive.
+| File | What it is |
+|---|---|
+| `images/logo.png` | The real logo, transparent background, trimmed and web-optimised (66KB, was 541KB). Used in the footer. |
+| `images/hero-house.jpg` | The house shot, used full-bleed in the hero. |
+| `images/social-share.jpg` | 1200×630 crop of the house — the preview when the link is shared on WhatsApp. |
+| `images/favicon.svg` | Simplified house mark in the brand colours. |
 
-**About the logo.** The hero masthead — the giant edge-to-edge `POPOYO` — is
-*live text*, not an image. It's set in Fredoka and stretched to the exact page
-width, which is why it stays crisp at any screen size and costs nothing to load.
-That follows the Chisel reference.
+**The hero masthead** — the giant edge-to-edge `POPOYO` — is *live text*, not an
+image. It's set in Fredoka, stretched to the exact page width, and filled cyan
+with a dark outline to mirror the logo's wordmark. It stays crisp at any screen
+size and costs nothing to load. That's the Chisel reference.
 
-The illustrated badge logo lives in the footer. There's a rough stand-in at
-`images/logo.svg` — export the real one as a **PNG with a transparent
-background** (about 600px wide), save it as `images/logo.png`, and change the
-`images/logo.svg` reference in `index.html` to `images/logo.png`.
+If you'd rather the real logo replace it, swap the `<svg class="masthead">` block
+in `index.html` for
+`<img class="masthead" src="images/logo.png" alt="Popoyo Surfboards">`.
 
-If you'd rather the real logo replace the big type masthead, that's a swap in
-`index.html`: delete the `<svg class="masthead">` block and put
-`<img class="masthead" src="images/logo.png" alt="Popoyo Surfboards">` in its
-place. It'll span the full width the same way.
+⚠️ **The house photo is 1448px wide**, which is fine on a laptop but will look
+slightly soft on a large desktop monitor. If you can re-export it at ~2400px
+wide, drop it in over `images/hero-house.jpg` and it'll sharpen up.
+
+---
+
+## 2. Photos still to take
+
+Six placeholders left. Each one tells you what to shoot. Phone camera is fine —
+golden hour (the hour before sunset) makes everything look expensive.
 
 | File to create | The shot |
 |---|---|
-| `hero-house.jpg` | **Most important.** The house shot you already have. Landscape. |
 | `boards-rack.jpg` | The rack of boards straight on. Show the range. |
 | `repair-bench.jpg` | The repair bench — resin, tools, a board mid-repair. Messy looks real. |
 | `anthony.jpg` | Portrait of Anthony. Board or ocean behind him. |
 | `step-1.jpg` | Finca Bar & Restaurant from the road. |
 | `step-2.jpg` | Looking up at the cliff from the sand, from where a person would stand. |
 | `step-3.jpg` | The white house with the boards out front. |
-| `social-share.jpg` | Optional. The hero shot at 1200×630px — the preview when the link is shared on WhatsApp. |
 
 **To swap a photo in:**
 
@@ -50,7 +57,7 @@ place. It'll span the full width the same way.
 3. Change `.svg` to `.jpg`. Done.
 
 ```html
-<img src="images/hero-house.svg" alt="...">   →   <img src="images/hero-house.jpg" alt="...">
+<img src="images/boards-rack.svg" alt="...">   →   <img src="images/boards-rack.jpg" alt="...">
 ```
 
 **Shrink photos first.** A phone photo is ~5MB, painful on Nicaraguan wifi.
@@ -59,7 +66,7 @@ they look identical.
 
 ---
 
-## 2. To confirm with Anthony
+## 3. To confirm with Anthony
 
 Search `index.html` for `TODO`.
 
@@ -73,7 +80,7 @@ Search `index.html` for `TODO`.
 
 ---
 
-## 3. Putting it online
+## 4. Putting it online
 
 1. Go to https://app.netlify.com/drop
 2. Drag the `popoyo-surfboards` folder onto the page.
@@ -87,7 +94,7 @@ Cloudflare Pages works the same way, also free.
 
 ---
 
-## 4. Worth doing after launch
+## 5. Worth doing after launch
 
 **Google Business Profile.** For anyone searching "surfboard rental Popoyo" this
 matters more than the website does. Free, 15 minutes on his phone at
@@ -98,22 +105,22 @@ A Spanish version is worth adding once the English copy is locked.
 
 ---
 
-## 5. Editing
+## 6. Editing
 
 All text is in `index.html` as plain readable sentences. Change it, save,
 refresh. Colours are the first block of `styles.css` — change one value and it
 updates everywhere:
 
 ```css
---cyan: #29CFE3;   /* pulled from the logo */
---pink: #ED72C1;
---navy: #10202F;   /* the outline colour on everything */
---cream: #FFF8F0;
+--cyan:      #0AD2E2;   /* the POPOYO wordmark */
+--pink:      #CF78BC;   /* the sun */
+--pink-deep: #AF619E;   /* the SURFBOARDS pill */
+--navy:      #013543;   /* the outline on every shape */
+--cream:     #FAF7E8;   /* the pill lettering */
 ```
 
-If the real logo's cyan and pink don't exactly match those hex codes, sample
-them off the logo file and paste them in here — everything on the page will
-fall into line.
+These were sampled pixel-for-pixel out of `logo.png`, so the site and the logo
+are using literally the same colours.
 
 The headings use **Fredoka**, loaded from Google Fonts. It's the closest free
 match to the logo's chunky rounded lettering. If the logo uses a specific font
