@@ -63,7 +63,7 @@
   <!-- ============ PRICES ============ -->
   <section class="section section-cyan" id="prices">
     <div class="wrap">
-      <p class="eyebrow">What it costs</p>
+      <p class="eyebrow">&iquest;Qu&eacute; tienes?</p>
       <ul class="prices">
         <li>
           <p class="price-label">Rentals</p>
@@ -73,27 +73,39 @@
         <li>
           <p class="price-label">Boards for sale</p>
           <p class="price-figure">$150<span>&amp; up</span></p>
-          <p class="price-note">New and used. We buy boards too — handy if you're flying home.</p>
+          <p class="price-note">We buy boards too, so hit me up if you've got something to sell.</p>
         </li>
         <li>
           <p class="price-label">Ding repair</p>
           <p class="price-figure">Ask us</p>
-          <p class="price-note">Cracks, fin boxes, delamination. Honest quote before we start.</p>
+          <p class="price-note">Cracks, fin boxes, delamination — we got you.</p>
         </li>
       </ul>
     </div>
   </section>
 
-  <!-- ============ PHOTO BAND ============ -->
-  <section class="band">
-    <figure>
-      <!-- REPLACE: images/boards-rack.jpg -->
-      <img src="images/boards-rack.svg" alt="Surfboards on the rental rack">
-    </figure>
-    <figure>
-      <!-- REPLACE: images/repair-bench.jpg -->
-      <img src="images/repair-bench.svg" alt="The ding repair bench">
-    </figure>
+  <!-- ============ SLIDER ============ -->
+  <section class="slider" id="slider" aria-roledescription="carousel" aria-label="Around the shop">
+    <div class="slides">
+      <figure class="slide is-active">
+        <img src="images/slide-1.jpg" alt="The Popoyo Surfboards house on the cliff" loading="lazy">
+      </figure>
+      <figure class="slide">
+        <img src="images/slide-2.png" alt="The Popoyo ding repair and rentals hut, painted with a surf mural" loading="lazy">
+      </figure>
+      <figure class="slide">
+        <img src="images/slide-3.png" alt="Surfers on the beach with a line-up of rental boards" loading="lazy">
+      </figure>
+    </div>
+
+    <button class="slider-arrow prev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button class="slider-arrow next" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="slider-dots" role="tablist" aria-label="Choose photo"></div>
   </section>
 
   <!-- ============ FIND US ============ -->

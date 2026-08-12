@@ -20,6 +20,14 @@ images/         logo, hero photo, and placeholders for the rest
 | `images/hero-house.jpg` | The house shot, used full-bleed in the hero. |
 | `images/social-share.jpg` | 1200×630 crop of the house — the preview when the link is shared on WhatsApp. |
 | `images/favicon.svg` | Simplified house mark in the brand colours. |
+| `images/slide-1.jpg` | Slider 1 — the house. |
+| `images/slide-2.png` | Slider 2 — the ding repair hut mural. |
+| `images/slide-3.png` | Slider 3 — surfers with the rental boards. |
+
+All three slider images were cropped to a matching 16:9 so they don't jump as
+they rotate. The slider auto-advances every 5s, pauses on hover/focus and when
+the tab is hidden, supports arrows, dots, keyboard and swipe, and stops
+auto-advancing for anyone with reduced-motion turned on.
 
 **The hero masthead** — the giant edge-to-edge `POPOYO` — is *live text*, not an
 image. It's set in Fredoka, stretched to the exact page width, and filled cyan
@@ -38,13 +46,11 @@ wide, drop it in over `images/hero-house.jpg` and it'll sharpen up.
 
 ## 2. Photos still to take
 
-Six placeholders left. Each one tells you what to shoot. Phone camera is fine —
+Four placeholders left. Each one tells you what to shoot. Phone camera is fine —
 golden hour (the hour before sunset) makes everything look expensive.
 
 | File to create | The shot |
 |---|---|
-| `boards-rack.jpg` | The rack of boards straight on. Show the range. |
-| `repair-bench.jpg` | The repair bench — resin, tools, a board mid-repair. Messy looks real. |
 | `anthony.jpg` | **You already have this** — the shot of Anthony with the boards. Just save it into `images/`. |
 | `step-1.jpg` | Popoyo main break, from where people arrive. |
 | `step-2.jpg` | Facing the cliff from the beach. |
