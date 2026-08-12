@@ -13,8 +13,14 @@
 <meta property="og:url" content="https://www.popoyosurfboards.com/">
 <meta property="og:image" content="https://www.popoyosurfboards.com/images/social-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#10202F">
 
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,7 +29,10 @@
 
 <header class="site-header" id="siteHeader">
   <div class="wrap header-inner">
-    <a class="brand" href="#top">Popoyo Surfboards</a>
+    <a class="brand" href="#top">
+      <!-- REPLACE: images/logo.png — export the real logo with a transparent background -->
+      <img src="images/logo.svg" alt="Popoyo Surfboards">
+    </a>
     <a class="btn btn-wa btn-sm"
        href="https://wa.me/50587966391?text=Hola!%20I'd%20like%20to%20rent%20a%20surfboard."
        target="_blank" rel="noopener">WhatsApp</a>
@@ -35,41 +44,47 @@
   <!-- ============ HERO ============ -->
   <section class="hero" id="top">
     <div class="hero-media">
-      <!-- REPLACE: images/hero-house.jpg -->
-      <img src="images/hero-house.svg" alt="The white house on the cliff at Playa Popoyo" fetchpriority="high">
+      <!-- REPLACE: images/hero-house.jpg — the house shot you already have -->
+      <img src="images/hero-house.svg" alt="The Popoyo Surfboards house on the cliff at Playa Popoyo" fetchpriority="high">
     </div>
 
     <div class="wrap hero-content">
-      <p class="eyebrow">Playa Popoyo, Nicaragua</p>
-      <h1>Grab a board.</h1>
-      <p class="lede">
-        Surfboard rentals and ding repair, on the beach at the main Popoyo break.
-      </p>
+      <img class="hero-logo" src="images/logo.svg" alt="Popoyo Surfboards">
+      <h1>Grab a board</h1>
+      <p class="lede">Surfboard rentals &amp; ding repair, right on the beach at the main Popoyo break.</p>
+
       <p class="hero-price">
-        Rent from <strong>$12</strong> a day &nbsp;·&nbsp; Buy from <strong>$150</strong>
+        <span class="tag tag-cyan">Rent from $12 a day</span>
+        <span class="tag tag-pink">Buy from $150</span>
       </p>
+
       <a class="btn btn-wa btn-lg"
          href="https://wa.me/50587966391?text=Hola!%20I'd%20like%20to%20rent%20a%20surfboard."
          target="_blank" rel="noopener">Message us on WhatsApp</a>
-      <p class="hero-note">Open every day, 6am – 6pm</p>
+      <p class="hero-note">Open every day · 6am – 6pm</p>
     </div>
+
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 44c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v46H0Z"/>
+    </svg>
   </section>
 
   <!-- ============ PRICES ============ -->
   <section class="section" id="prices">
     <div class="wrap">
+      <h2 class="center">What it costs</h2>
       <ul class="prices">
-        <li>
+        <li class="sticker sticker-cyan">
           <p class="price-label">Rentals</p>
-          <p class="price-figure">From $12<span>/ day</span></p>
+          <p class="price-figure">$12<span>/ day</span></p>
           <p class="price-note">Soft tops and hard tops, 5'3" to 10'. Cheaper the longer you keep it.</p>
         </li>
-        <li>
+        <li class="sticker sticker-pink">
           <p class="price-label">Boards for sale</p>
-          <p class="price-figure">From $150</p>
+          <p class="price-figure">$150<span>&amp; up</span></p>
           <p class="price-note">New and used. We buy boards too — handy if you're flying home.</p>
         </li>
-        <li>
+        <li class="sticker sticker-cyan">
           <p class="price-label">Ding repair</p>
           <p class="price-figure">Ask us</p>
           <p class="price-note">Cracks, fin boxes, delamination. Honest quote before we start.</p>
@@ -91,15 +106,15 @@
   </section>
 
   <!-- ============ FIND US ============ -->
-  <section class="section" id="find-us">
+  <section class="section section-cyan" id="find-us">
     <div class="wrap">
-      <h2>Finding us</h2>
-      <p class="section-lede">
-        There are no street addresses here. Find Finca Bar &amp; Restaurant at the
-        main surf spot, then look up — we're the white two-storey house on the cliff.
+      <h2 class="center">Finding us</h2>
+      <p class="section-lede center">
+        No street addresses out here. Find Finca Bar &amp; Restaurant at the main
+        surf spot, then look up — we're the white house on the cliff.
       </p>
 
-      <div class="map-wrap">
+      <div class="frame map-wrap">
         <!-- TODO: replace these coordinates with the exact pin dropped at the house -->
         <iframe
           title="Map showing Popoyo Surfboards at Playa Popoyo, Nicaragua"
@@ -108,34 +123,34 @@
       </div>
 
       <div class="map-actions">
-        <a class="btn btn-dark btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=11.4746,-86.1245" target="_blank" rel="noopener">Directions</a>
-        <span class="map-note">Signal is patchy out here — screenshot it before you set off.</span>
+        <a class="btn btn-dark btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=11.4746,-86.1245" target="_blank" rel="noopener">Get directions</a>
+        <span class="map-note">Signal is patchy — screenshot it before you set off.</span>
       </div>
 
       <ol class="steps">
-        <li>
+        <li class="sticker">
           <!-- REPLACE: images/step-1.jpg -->
           <img src="images/step-1.svg" alt="Finca Bar and Restaurant">
-          <p><span>1</span> Start at Finca Bar &amp; Restaurant.</p>
+          <p><span class="step-num">1</span> Start at Finca Bar &amp; Restaurant.</p>
         </li>
-        <li>
+        <li class="sticker">
           <!-- REPLACE: images/step-2.jpg -->
           <img src="images/step-2.svg" alt="Looking up at the cliff from the beach">
-          <p><span>2</span> Face the ocean and look up to the cliff.</p>
+          <p><span class="step-num">2</span> Face the ocean, look up to the cliff.</p>
         </li>
-        <li>
+        <li class="sticker">
           <!-- REPLACE: images/step-3.jpg -->
-          <img src="images/step-3.svg" alt="The white two-storey house">
-          <p><span>3</span> The white house with the boards out front.</p>
+          <img src="images/step-3.svg" alt="The white house with boards out front">
+          <p><span class="step-num">3</span> The white house with the boards out front.</p>
         </li>
       </ol>
     </div>
   </section>
 
   <!-- ============ ABOUT ============ -->
-  <section class="section section-alt" id="about">
+  <section class="section" id="about">
     <div class="wrap about">
-      <div class="about-media">
+      <div class="frame about-media">
         <!-- REPLACE: images/anthony.jpg -->
         <img src="images/anthony.svg" alt="Anthony Pantuso, owner">
       </div>

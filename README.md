@@ -17,9 +17,19 @@ images/         photos (currently placeholders)
 Every placeholder tells you what to shoot. Phone camera is fine. Golden hour
 (the hour before sunset) makes everything look expensive.
 
+**The logo comes first.** There's a rough stand-in at `images/logo.svg`. Export
+the real one as a **PNG with a transparent background** (about 800px wide), save
+it as `images/logo.png`, then change the two `images/logo.svg` references in
+`index.html` to `images/logo.png`.
+
+The logo appears twice — big in the middle of the hero, and small in the header
+once you scroll. The stacked lockup gets cramped at header size, so if you have
+a **horizontal version** (badge on the left, wordmark on the right), export that
+one too as `images/logo-wide.png` and use it for the header.
+
 | File to create | The shot |
 |---|---|
-| `hero-house.jpg` | **Most important.** The white house on the cliff, wide, from the beach. Late afternoon. |
+| `hero-house.jpg` | **Most important.** The house shot you already have. Landscape. |
 | `boards-rack.jpg` | The rack of boards straight on. Show the range. |
 | `repair-bench.jpg` | The repair bench — resin, tools, a board mid-repair. Messy looks real. |
 | `anthony.jpg` | Portrait of Anthony. Board or ocean behind him. |
@@ -87,7 +97,22 @@ A Spanish version is worth adding once the English copy is locked.
 
 All text is in `index.html` as plain readable sentences. Change it, save,
 refresh. Colours are the first block of `styles.css` — change one value and it
-updates everywhere.
+updates everywhere:
+
+```css
+--cyan: #29CFE3;   /* pulled from the logo */
+--pink: #ED72C1;
+--navy: #10202F;   /* the outline colour on everything */
+--cream: #FFF8F0;
+```
+
+If the real logo's cyan and pink don't exactly match those hex codes, sample
+them off the logo file and paste them in here — everything on the page will
+fall into line.
+
+The headings use **Fredoka**, loaded from Google Fonts. It's the closest free
+match to the logo's chunky rounded lettering. If the logo uses a specific font
+you own, swap the `--display` value in `styles.css`.
 
 To preview locally:
 
