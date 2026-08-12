@@ -20,14 +20,17 @@ images/         logo, hero photo, and placeholders for the rest
 | `images/hero-house.jpg` | The house shot, used full-bleed in the hero. |
 | `images/social-share.jpg` | 1200×630 crop of the house — the preview when the link is shared on WhatsApp. |
 | `images/favicon.svg` | Simplified house mark in the brand colours. |
-| `images/slide-1.jpg` | Slider 1 — the house. |
-| `images/slide-2.png` | Slider 2 — the ding repair hut mural. |
-| `images/slide-3.png` | Slider 3 — surfers with the rental boards. |
+| `images/photo-garage.png` | The ding repair hut mural (treated). |
+| `images/photo-people.png` | Surfers with the rental boards (treated). |
+| `images/step-1.jpg` | Directions 1 — satellite map. |
+| `images/step-2.jpg` | Directions 2 — the house from the beach. |
+| `images/step-3.jpg` | Directions 3 — the ding repair hut. |
+| `images/anthony.jpg` | Anthony, in the About section. |
 
-All three slider images were cropped to a matching 16:9 so they don't jump as
-they rotate. The slider auto-advances every 5s, pauses on hover/focus and when
-the tab is hidden, supports arrows, dots, keyboard and swipe, and stops
-auto-advancing for anyone with reduced-motion turned on.
+The two feature photos are cropped to a matching 16:9 and sit side by side with
+a gap. The three direction photos are cropped to a matching 3:2 so the row reads
+evenly; the map crop deliberately keeps the "© Google" attribution in frame, and
+the hut crop is biased left so the painted sign stays visible.
 
 **The hero masthead** — the giant edge-to-edge `POPOYO` — is *live text*, not an
 image. It's set in Fredoka, stretched to the exact page width, and filled cyan
@@ -46,15 +49,7 @@ wide, drop it in over `images/hero-house.jpg` and it'll sharpen up.
 
 ## 2. Photos still to take
 
-Four placeholders left. Each one tells you what to shoot. Phone camera is fine —
-golden hour (the hour before sunset) makes everything look expensive.
-
-| File to create | The shot |
-|---|---|
-| `anthony.jpg` | **You already have this** — the shot of Anthony with the boards. Just save it into `images/`. |
-| `step-1.jpg` | Popoyo main break, from where people arrive. |
-| `step-2.jpg` | Facing the cliff from the beach. |
-| `step-3.jpg` | The white house & blue house on the left. |
+None — every image on the site is now a real photo. No placeholders left.
 
 **To swap a photo in:**
 
@@ -79,9 +74,10 @@ they look identical.
       copy the text and reviewer names from the Google listing:
       https://maps.app.goo.gl/DqKufowUCZi9LhMv5
       (Google's cookie wall blocks reading them automatically.)
-- [ ] **Anthony's photo** — save the photo of him as `images/anthony.jpg`, then
-      change `anthony.svg` to `anthony.jpg` in `index.html`. Two people are in
-      that shot; tell me which one is Anthony if you want a caption naming him.
+- [ ] **Step 3's caption vs its photo.** The caption is your wording — "the
+      white house & blue house are on your left" — but the photo is the ding
+      repair hut. Both are right, they just don't quite describe each other.
+      Worth a tweak either way.
 - [ ] **$12/day and $150** — confirm both. His old site said C$500 for 24 hours
       (about $13.50), so $12 may be the multi-day rate rather than the day-one rate.
 - [ ] **Ding repair** — currently says "Ask us". Add a starting price if he has one.

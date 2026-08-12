@@ -239,53 +239,18 @@ p { margin: 0 0 1em; }
 }
 .price-note { margin: 0; font-size: 1rem; max-width: 40ch; }
 
-/* ---------- Slider ---------- */
-.slider {
-  position: relative;
-  background: var(--navy);
+/* ---------- Photo band ---------- */
+.band { padding: clamp(40px, 6vw, 76px) 0; }
+.band-grid { display: grid; grid-template-columns: 1fr; gap: clamp(22px, 3.2vw, 40px); }
+.band figure {
+  margin: 0;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
+  border: var(--line) solid var(--navy);
+  border-radius: 18px;
+  box-shadow: var(--pop);
 }
-.slides { position: relative; aspect-ratio: 16 / 9; }
-.slide {
-  position: absolute; inset: 0; margin: 0;
-  opacity: 0;
-  transition: opacity .7s ease;
-  pointer-events: none;
-}
-.slide.is-active { opacity: 1; pointer-events: auto; }
-.slide img { width: 100%; height: 100%; object-fit: cover; }
-
-.slider-arrow {
-  position: absolute; top: 50%; transform: translateY(-50%);
-  z-index: 2;
-  width: 46px; height: 46px;
-  display: grid; place-items: center;
-  border: 2px solid var(--navy);
-  border-radius: 50%;
-  background: var(--cream);
-  color: var(--navy);
-  cursor: pointer;
-  transition: background-color .2s ease, transform .15s ease;
-}
-.slider-arrow:hover { background: var(--cyan); }
-.slider-arrow svg { width: 22px; height: 22px; }
-.slider-arrow.prev { left: clamp(12px, 2.4vw, 26px); }
-.slider-arrow.next { right: clamp(12px, 2.4vw, 26px); }
-
-.slider-dots {
-  position: absolute; z-index: 2;
-  left: 0; right: 0; bottom: clamp(12px, 2vw, 22px);
-  display: flex; justify-content: center; gap: 10px;
-}
-.slider-dots button {
-  width: 11px; height: 11px; padding: 0;
-  border: 2px solid var(--navy);
-  border-radius: 50%;
-  background: var(--cream);
-  cursor: pointer;
-  transition: background-color .2s ease, transform .2s ease;
-}
-.slider-dots button[aria-selected="true"] { background: var(--cyan); transform: scale(1.28); }
+.band img { width: 100%; height: 100%; object-fit: cover; }
 
 /* ---------- Find us ---------- */
 .frame {
@@ -427,6 +392,7 @@ p { margin: 0 0 1em; }
 @media (min-width: 700px) {
   .steps { grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .review-list { grid-template-columns: repeat(3, 1fr); }
+  .band-grid { grid-template-columns: 1fr 1fr; }
   .prices li { grid-template-columns: 200px minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
   .price-label { padding-top: 0; }
   .price-note { justify-self: end; }
