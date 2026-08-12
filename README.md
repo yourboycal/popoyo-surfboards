@@ -45,10 +45,10 @@ golden hour (the hour before sunset) makes everything look expensive.
 |---|---|
 | `boards-rack.jpg` | The rack of boards straight on. Show the range. |
 | `repair-bench.jpg` | The repair bench — resin, tools, a board mid-repair. Messy looks real. |
-| `anthony.jpg` | Portrait of Anthony. Board or ocean behind him. |
-| `step-1.jpg` | Finca Bar & Restaurant from the road. |
-| `step-2.jpg` | Looking up at the cliff from the sand, from where a person would stand. |
-| `step-3.jpg` | The white house with the boards out front. |
+| `anthony.jpg` | **You already have this** — the shot of Anthony with the boards. Just save it into `images/`. |
+| `step-1.jpg` | Popoyo main break, from where people arrive. |
+| `step-2.jpg` | Facing the cliff from the beach. |
+| `step-3.jpg` | The white house & blue house on the left. |
 
 **To swap a photo in:**
 
@@ -68,15 +68,21 @@ they look identical.
 
 ## 3. To confirm with Anthony
 
-Search `index.html` for `TODO`.
-
-- [ ] **The map pin is wrong** — it currently sits in the estuary, not on the
-      beach. Stand at the house, long-press in Google Maps, copy the
-      coordinates, and replace `11.4746,-86.1245` (3 places in `index.html`).
+- [ ] **⚠️ The three reviews are placeholder text** and say "PASTE REVIEW 1
+      HERE". They must be replaced with the real ones before this goes live —
+      copy the text and reviewer names from the Google listing:
+      https://maps.app.goo.gl/DqKufowUCZi9LhMv5
+      (Google's cookie wall blocks reading them automatically.)
+- [ ] **Anthony's photo** — save the photo of him as `images/anthony.jpg`, then
+      change `anthony.svg` to `anthony.jpg` in `index.html`. Two people are in
+      that shot; tell me which one is Anthony if you want a caption naming him.
 - [ ] **$12/day and $150** — confirm both. His old site said C$500 for 24 hours
       (about $13.50), so $12 may be the multi-day rate rather than the day-one rate.
 - [ ] **Ding repair** — currently says "Ask us". Add a starting price if he has one.
 - [ ] **Is +505 8796 6391 definitely WhatsApp?** Every button points at it.
+
+✅ **The map pin is now correct** — `11.4603618, -86.1105813`, resolved from the
+Google listing. The old placeholder was about 2km off, in the estuary.
 
 ---
 

@@ -36,10 +36,11 @@
     </div>
 
     <div class="masthead-wrap">
-      <!-- Logo goes here once placement is decided:
-           <img class="masthead-logo" src="images/logo.png" alt="Popoyo Surfboards"> -->
       <div class="masthead-row">
         <p class="masthead-sub">Playa Popoyo &middot; Tola, Nicaragua</p>
+        <a class="masthead-logo" href="#top">
+          <img src="images/logo.png" alt="Popoyo Surfboards" fetchpriority="high">
+        </a>
         <nav class="hero-nav" aria-label="Main">
           <a href="#prices">Prices</a>
           <a href="#find-us">Find Us</a>
@@ -99,40 +100,41 @@
   <section class="section" id="find-us">
     <div class="wrap">
       <p class="eyebrow">Finding us</p>
-      <h2>The white house<br>on the cliff</h2>
+      <h2>The white house<br>&amp; the blue house</h2>
       <p class="section-lede">
-        No street addresses out here. Find Finca Bar &amp; Restaurant at the main
-        surf spot, then look up.
+        No street addresses out here, so go by landmarks. Three steps and you're at the rack.
       </p>
 
       <div class="frame map-wrap">
-        <!-- TODO: replace these coordinates with the exact pin dropped at the house -->
         <iframe
           title="Map showing Popoyo Surfboards at Playa Popoyo, Nicaragua"
-          src="https://maps.google.com/maps?q=11.4746,-86.1245&z=16&output=embed"
+          src="https://maps.google.com/maps?q=11.4603618,-86.1105813&z=16&output=embed"
           loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
 
       <div class="map-actions">
-        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=11.4746,-86.1245" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn" href="https://maps.app.goo.gl/DqKufowUCZi9LhMv5" target="_blank" rel="noopener">Open in Google Maps</a>
         <span class="map-note">Signal is patchy — screenshot it before you set off.</span>
       </div>
 
       <ol class="steps">
         <li class="sticker">
           <!-- REPLACE: images/step-1.jpg -->
-          <img src="images/step-1.svg" alt="Finca Bar and Restaurant">
-          <p><span class="step-num">1</span> Start at Finca Bar &amp; Restaurant.</p>
+          <img src="images/step-1.svg" alt="Popoyo main break">
+          <p>
+            <span class="step-num">1</span> Head to
+            <a href="https://maps.app.goo.gl/DqKufowUCZi9LhMv5" target="_blank" rel="noopener">Popoyo main break</a>.
+          </p>
         </li>
         <li class="sticker">
           <!-- REPLACE: images/step-2.jpg -->
-          <img src="images/step-2.svg" alt="Looking up at the cliff from the beach">
-          <p><span class="step-num">2</span> Face the ocean, look up to the cliff.</p>
+          <img src="images/step-2.svg" alt="Facing the cliff from the beach">
+          <p><span class="step-num">2</span> Face the cliff.</p>
         </li>
         <li class="sticker">
           <!-- REPLACE: images/step-3.jpg -->
-          <img src="images/step-3.svg" alt="The white house with boards out front">
-          <p><span class="step-num">3</span> The white house with the boards out front.</p>
+          <img src="images/step-3.svg" alt="The white house and blue house on the cliff">
+          <p><span class="step-num">3</span> The white house &amp; blue house are on your left.</p>
         </li>
       </ol>
     </div>
@@ -142,8 +144,8 @@
   <section class="section section-navy" id="about">
     <div class="wrap about">
       <div class="about-media">
-        <!-- REPLACE: images/anthony.jpg -->
-        <img src="images/anthony.svg" alt="Anthony Pantuso, owner">
+        <!-- REPLACE: save the photo of Anthony as images/anthony.jpg, then change .svg to .jpg below -->
+        <img src="images/anthony.svg" alt="Anthony Pantuso outside the shop at Playa Popoyo">
       </div>
       <div class="about-body">
         <p class="eyebrow">The owner</p>
@@ -155,6 +157,39 @@
           where to paddle out.
         </p>
       </div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <!-- ⚠️ PLACEHOLDER TEXT — replace all three with the real Google reviews
+       before this goes live. Copy them from:
+       https://maps.app.goo.gl/DqKufowUCZi9LhMv5 -->
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow">What people say</p>
+      <h2 class="reviews-title">Reviews</h2>
+
+      <ul class="review-list">
+        <li class="sticker review">
+          <p class="stars" aria-label="5 out of 5">★★★★★</p>
+          <blockquote>PASTE REVIEW 1 HERE</blockquote>
+          <p class="reviewer">Reviewer name</p>
+        </li>
+        <li class="sticker review">
+          <p class="stars" aria-label="5 out of 5">★★★★★</p>
+          <blockquote>PASTE REVIEW 2 HERE</blockquote>
+          <p class="reviewer">Reviewer name</p>
+        </li>
+        <li class="sticker review">
+          <p class="stars" aria-label="5 out of 5">★★★★★</p>
+          <blockquote>PASTE REVIEW 3 HERE</blockquote>
+          <p class="reviewer">Reviewer name</p>
+        </li>
+      </ul>
+
+      <p class="reviews-link">
+        <a href="https://maps.app.goo.gl/DqKufowUCZi9LhMv5" target="_blank" rel="noopener">Read all reviews on Google</a>
+      </p>
     </div>
   </section>
 
@@ -213,7 +248,7 @@
     "addressRegion": "Rivas",
     "addressCountry": "NI"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 11.4746, "longitude": -86.1245 },
+  "geo": { "@type": "GeoCoordinates", "latitude": 11.4603618, "longitude": -86.1105813 },
   "openingHoursSpecification": [{
     "@type": "OpeningHoursSpecification",
     "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
