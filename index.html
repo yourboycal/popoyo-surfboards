@@ -27,18 +27,6 @@
 
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header" id="siteHeader">
-  <div class="wrap header-inner">
-    <a class="brand" href="#top">
-      <!-- REPLACE: images/logo.png — export the real logo with a transparent background -->
-      <img src="images/logo.svg" alt="Popoyo Surfboards">
-    </a>
-    <a class="btn btn-wa btn-sm"
-       href="https://wa.me/50587966391?text=Hola!%20I'd%20like%20to%20rent%20a%20surfboard."
-       target="_blank" rel="noopener">WhatsApp</a>
-  </div>
-</header>
-
 <main id="main">
 
   <!-- ============ HERO ============ -->
@@ -48,43 +36,48 @@
       <img src="images/hero-house.svg" alt="The Popoyo Surfboards house on the cliff at Playa Popoyo" fetchpriority="high">
     </div>
 
-    <div class="wrap hero-content">
-      <img class="hero-logo" src="images/logo.svg" alt="Popoyo Surfboards">
-      <h1>Grab a board</h1>
-      <p class="lede">Surfboard rentals &amp; ding repair, right on the beach at the main Popoyo break.</p>
-
-      <p class="hero-price">
-        <span class="tag tag-cyan">Rent from $12 a day</span>
-        <span class="tag tag-pink">Buy from $150</span>
-      </p>
-
-      <a class="btn btn-wa btn-lg"
-         href="https://wa.me/50587966391?text=Hola!%20I'd%20like%20to%20rent%20a%20surfboard."
-         target="_blank" rel="noopener">Message us on WhatsApp</a>
-      <p class="hero-note">Open every day · 6am – 6pm</p>
+    <!-- Full-width wordmark masthead -->
+    <div class="masthead-wrap">
+      <svg class="masthead" viewBox="0 0 1200 178" role="img" aria-label="Popoyo">
+        <text x="4" y="160" textLength="1192" lengthAdjust="spacing" font-size="215">POPOYO</text>
+      </svg>
+      <div class="masthead-row">
+        <p class="masthead-sub">Surfboards &middot; Playa Popoyo, Nicaragua</p>
+        <nav class="hero-nav" aria-label="Main">
+          <a href="#prices">Prices</a>
+          <a href="#find-us">Find Us</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
     </div>
 
-    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 44c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v46H0Z"/>
-    </svg>
+    <div class="hero-content">
+      <h1>Surfboard rentals<br>&amp; ding repair</h1>
+      <p class="lede">Right on the beach at the main Popoyo break.</p>
+      <p class="hero-price">Rent from <strong>$12</strong> a day &nbsp;/&nbsp; Buy from <strong>$150</strong></p>
+      <a class="btn-outline"
+         href="https://wa.me/50587966391?text=Hola!%20I'd%20like%20to%20rent%20a%20surfboard."
+         target="_blank" rel="noopener">Message us on WhatsApp</a>
+    </div>
   </section>
 
   <!-- ============ PRICES ============ -->
-  <section class="section" id="prices">
+  <section class="section section-cyan" id="prices">
     <div class="wrap">
-      <h2 class="center">What it costs</h2>
+      <p class="eyebrow">What it costs</p>
       <ul class="prices">
-        <li class="sticker sticker-cyan">
+        <li>
           <p class="price-label">Rentals</p>
           <p class="price-figure">$12<span>/ day</span></p>
           <p class="price-note">Soft tops and hard tops, 5'3" to 10'. Cheaper the longer you keep it.</p>
         </li>
-        <li class="sticker sticker-pink">
+        <li>
           <p class="price-label">Boards for sale</p>
           <p class="price-figure">$150<span>&amp; up</span></p>
           <p class="price-note">New and used. We buy boards too — handy if you're flying home.</p>
         </li>
-        <li class="sticker sticker-cyan">
+        <li>
           <p class="price-label">Ding repair</p>
           <p class="price-figure">Ask us</p>
           <p class="price-note">Cracks, fin boxes, delamination. Honest quote before we start.</p>
@@ -106,12 +99,13 @@
   </section>
 
   <!-- ============ FIND US ============ -->
-  <section class="section section-cyan" id="find-us">
+  <section class="section" id="find-us">
     <div class="wrap">
-      <h2 class="center">Finding us</h2>
-      <p class="section-lede center">
+      <p class="eyebrow">Finding us</p>
+      <h2>The white house<br>on the cliff</h2>
+      <p class="section-lede">
         No street addresses out here. Find Finca Bar &amp; Restaurant at the main
-        surf spot, then look up — we're the white house on the cliff.
+        surf spot, then look up.
       </p>
 
       <div class="frame map-wrap">
@@ -123,7 +117,7 @@
       </div>
 
       <div class="map-actions">
-        <a class="btn btn-dark btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=11.4746,-86.1245" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=11.4746,-86.1245" target="_blank" rel="noopener">Get directions</a>
         <span class="map-note">Signal is patchy — screenshot it before you set off.</span>
       </div>
 
@@ -148,13 +142,14 @@
   </section>
 
   <!-- ============ ABOUT ============ -->
-  <section class="section" id="about">
+  <section class="section section-navy" id="about">
     <div class="wrap about">
-      <div class="frame about-media">
+      <div class="about-media">
         <!-- REPLACE: images/anthony.jpg -->
         <img src="images/anthony.svg" alt="Anthony Pantuso, owner">
       </div>
       <div class="about-body">
+        <p class="eyebrow">The owner</p>
         <h2>Anthony</h2>
         <p class="quote">"My passion for surfing began in 1971, when I was seven, growing up in Newport Beach."</p>
         <p>
@@ -169,30 +164,41 @@
   <!-- ============ CONTACT ============ -->
   <section class="section contact" id="contact">
     <div class="wrap">
-      <h2>See you on the beach</h2>
-      <a class="btn btn-wa btn-lg"
+      <p class="eyebrow">Come say hello</p>
+      <h2>See you on<br>the beach</h2>
+      <a class="phone-link"
          href="https://wa.me/50587966391?text=Hola!%20I'd%20like%20to%20rent%20a%20surfboard."
          target="_blank" rel="noopener">+505 8796 6391</a>
-      <p class="contact-note">WhatsApp or call · Open every day, 6am – 6pm</p>
+      <p class="contact-note">WhatsApp or call &middot; Open every day, 6am – 6pm</p>
     </div>
   </section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <p>Popoyo Surfboards — Rentals &amp; Ding Repair · Playa Popoyo, Tola, Nicaragua</p>
-    <p class="muted">&copy; <span id="year">2026</span></p>
+  <div class="wrap footer-inner">
+    <!-- REPLACE: images/logo.png — export the real logo with a transparent background -->
+    <img class="footer-logo" src="images/logo.svg" alt="Popoyo Surfboards">
+    <div>
+      <p>Popoyo Surfboards — Rentals &amp; Ding Repair &middot; Playa Popoyo, Tola, Nicaragua</p>
+      <p class="muted">&copy; <span id="year">2026</span></p>
+    </div>
   </div>
 </footer>
 
-<!-- Sticky WhatsApp button on mobile -->
-<a class="mobile-cta"
-   href="https://wa.me/50587966391?text=Hola!%20I'd%20like%20to%20rent%20a%20surfboard."
-   target="_blank" rel="noopener">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 5.83 2.42 8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
-  WhatsApp
-</a>
+<!-- Fixed utility bar, always visible -->
+<div class="utility-bar">
+  <span class="utility-left">
+    <span class="dot" aria-hidden="true"></span>
+    Open daily &middot; 6am – 6pm
+  </span>
+  <a class="utility-cta"
+     href="https://wa.me/50587966391?text=Hola!%20I'd%20like%20to%20rent%20a%20surfboard."
+     target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 5.83 2.42 8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.41-.56-.42h-.47c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+    WhatsApp
+  </a>
+</div>
 
 <!-- Tells Google this is a real local business. Helps you show up in map searches. -->
 <script type="application/ld+json">

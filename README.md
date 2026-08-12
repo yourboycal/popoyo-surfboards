@@ -17,15 +17,20 @@ images/         photos (currently placeholders)
 Every placeholder tells you what to shoot. Phone camera is fine. Golden hour
 (the hour before sunset) makes everything look expensive.
 
-**The logo comes first.** There's a rough stand-in at `images/logo.svg`. Export
-the real one as a **PNG with a transparent background** (about 800px wide), save
-it as `images/logo.png`, then change the two `images/logo.svg` references in
-`index.html` to `images/logo.png`.
+**About the logo.** The hero masthead — the giant edge-to-edge `POPOYO` — is
+*live text*, not an image. It's set in Fredoka and stretched to the exact page
+width, which is why it stays crisp at any screen size and costs nothing to load.
+That follows the Chisel reference.
 
-The logo appears twice — big in the middle of the hero, and small in the header
-once you scroll. The stacked lockup gets cramped at header size, so if you have
-a **horizontal version** (badge on the left, wordmark on the right), export that
-one too as `images/logo-wide.png` and use it for the header.
+The illustrated badge logo lives in the footer. There's a rough stand-in at
+`images/logo.svg` — export the real one as a **PNG with a transparent
+background** (about 600px wide), save it as `images/logo.png`, and change the
+`images/logo.svg` reference in `index.html` to `images/logo.png`.
+
+If you'd rather the real logo replace the big type masthead, that's a swap in
+`index.html`: delete the `<svg class="masthead">` block and put
+`<img class="masthead" src="images/logo.png" alt="Popoyo Surfboards">` in its
+place. It'll span the full width the same way.
 
 | File to create | The shot |
 |---|---|
