@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#1B3A5C"/>
+      <stop offset="38%"  stop-color="#4E6D8C"/>
+      <stop offset="62%"  stop-color="#C97B52"/>
+      <stop offset="82%"  stop-color="#E89F63"/>
+      <stop offset="100%" stop-color="#F0BC85"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#B87A52"/>
+      <stop offset="26%"  stop-color="#3E5C6E"/>
+      <stop offset="100%" stop-color="#16303F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="100%" r="60%">
+      <stop offset="0%"   stop-color="#FFD9A0" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#FFD9A0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="800" cy="560" r="300" fill="url(#glow)"/>
+  <circle cx="800" cy="556" r="62" fill="#FFE2B0" opacity=".95"/>
+
+  <!-- horizon / sea -->
+  <rect y="556" width="1600" height="344" fill="url(#sea)"/>
+  <g fill="#FFD9A0" opacity=".28">
+    <rect x="640" y="600" width="320" height="4" rx="2"/>
+    <rect x="700" y="638" width="200" height="3" rx="2"/>
+    <rect x="600" y="682" width="400" height="4" rx="2"/>
+  </g>
+  <path d="M0 700c140-26 260 20 400 4s250-42 400-24 260 44 400 26 260-30 400-16v210H0Z" fill="#0F2733" opacity=".55"/>
+
+  <!-- cliff + white house silhouette -->
+  <path d="M1080 900V620c0-16 12-28 28-28h60l40-44 40 44h64c16 0 28 12 28 28v280Z" fill="#0C1E2A" opacity=".28"/>
+  <path d="M1132 900V648h60v-64h56v64h64v252Z" fill="#F6F1E8" opacity=".9"/>
+  <rect x="1152" y="676" width="30" height="30" fill="#1B3A5C" opacity=".55"/>
+  <rect x="1216" y="676" width="30" height="30" fill="#1B3A5C" opacity=".55"/>
+  <rect x="1180" y="778" width="40" height="80" fill="#1B3A5C" opacity=".45"/>
+
+  <!-- beach -->
+  <path d="M0 838c220-34 460-14 700-6s520-26 900-40v108H0Z" fill="#2A3B44" opacity=".9"/>
+
+  <!-- placeholder label -->
+  <g transform="translate(800 250)" text-anchor="middle" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+    <rect x="-310" y="-52" width="620" height="128" rx="14" fill="#0C1E2A" opacity=".5"/>
+    <text y="-18" fill="#FFC9A6" font-size="17" font-weight="700" letter-spacing="2.6">PLACEHOLDER — SWAP THIS</text>
+    <text y="14" fill="#FFFFFF" font-size="25" font-weight="700">images/hero-house.jpg</text>
+    <text y="46" fill="#FFFFFF" font-size="18" opacity=".82">The white house on the cliff, shot wide from the beach.</text>
+  </g>
+</svg>
