@@ -69,11 +69,6 @@ they look identical.
 
 ## 3. To confirm with Anthony
 
-- [ ] **⚠️ The three reviews are placeholder text** and say "PASTE REVIEW 1
-      HERE". They must be replaced with the real ones before this goes live —
-      copy the text and reviewer names from the Google listing:
-      https://maps.app.goo.gl/DqKufowUCZi9LhMv5
-      (Google's cookie wall blocks reading them automatically.)
 - [ ] **Step 3's caption vs its photo.** The caption is your wording — "the
       white house & blue house are on your left" — but the photo is the ding
       repair hut. Both are right, they just don't quite describe each other.
@@ -85,6 +80,14 @@ they look identical.
 
 ✅ **The map pin is now correct** — `11.4603618, -86.1105813`, resolved from the
 Google listing. The old placeholder was about 2km off, in the estuary.
+
+✅ **The three reviews are real**, quoted verbatim from the Google listing.
+Don't reword them — they're other people's writing, quirks and all.
+
+**On opening hours:** the site now just says "Open daily" rather than
+6am–6pm. The specific hours were also removed from the structured data, so
+Google takes them from Anthony's Business Profile instead of from the site.
+If the 6–6 is firm and you want it back, say so.
 
 ---
 
